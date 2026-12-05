@@ -1,7 +1,7 @@
 {
   "id": "ocr",
   "name": "OCR",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Extract text from images, as plain text or as code with its indentation",
   "author": "georgemandis",
   "type": "native",
@@ -25,5 +25,6 @@
       "id": "code",
       "label": "As code"
     }
-  ]
+  ],
+  "preview": true
 }
